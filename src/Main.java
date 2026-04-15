@@ -5,7 +5,7 @@ public class Main {
         //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
         // to see how IntelliJ IDEA suggests fixing it.
            String h = "Thanh Tu";
-           String h1 = " Tu Tu";
+           String h1 = " thanh vien nhom 10";
            System.out.println(h+h1);
     }
 }
